@@ -1,0 +1,85 @@
+
+#Topbar{
+        height: 40px;
+        width: 1510px;
+        border: solid black;
+        background-color: aqua;
+        display: flex;
+        justify-content: space-evenly;
+        position: sticky;
+        top: 0;
+        font-family: 'Poppins',sans-serif;
+    }
+
+
+    th{
+        background-color: aqua;
+    }
+
+    table{
+        display: grid;
+        align-items: top ;
+        justify-content: top;
+        align-content: center;
+        justify-items: center;
+    }
+
+td,th{
+    padding: 10px;
+}
+
+#intro{
+    height: 500px;
+    width: 1510px;
+    border: solid black;
+    display: grid;
+    align-items: top ;
+    justify-content: top;
+    align-content: center;
+    justify-items: center;
+
+    
+}
+p{
+    font-size: 30px;
+}
+#skills{
+    display: grid;
+    align-items: top ;
+    justify-content: top;
+    align-content: center;
+    justify-items: center;
+}
+#qualifications{
+    height: 500px;
+    width: 1510px;
+    border: solid black;
+    display: grid;
+    align-items: top ;
+    justify-content: top;
+    align-content: center;
+    justify-items: center;
+    
+}
+#contact{
+    height: 500px;
+    width: 1510px;
+    border: solid black;
+    
+}
+form{
+    display: grid;
+    align-items: top ;
+    justify-content: top;
+    align-content: center;
+    justify-items: center;
+}
+input[type='text'],input[type='email'],textarea{
+    border: solid black;
+    border-radius :8px ;
+}
+button{
+    padding: 10px;
+    background-color: aqua;
+    border-radius: 8px;
+}
